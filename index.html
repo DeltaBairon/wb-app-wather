@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Clima dinámico → ESP32</title>
+  <link rel="stylesheet" href="styles/styles.css" />
+</head>
+<body>
+  <main class="card">
+    <header>
+      <h1>Clima (dinámico)</h1>
+      <p class="sub">Escribe una ciudad o elige una aleatoria desde internet</p>
+    </header>
+
+    <div class="controls">
+      <input id="city-input" type="text" placeholder="Escribe: Medellín, Colombia" />
+      <div class="row">
+        <button id="btn-search">🔍 Buscar</button>
+        <button id="btn-random">🎲 Ciudad aleatoria</button>
+      </div>
+    </div>
+
+    <section class="result">
+      <div id="city-name" class="large">—</div>
+      <div id="temp" class="big">-- °C</div>
+      <div id="weather-desc" class="small">—</div>
+      <div id="status" class="status">Listo</div>
+    </section>
+
+    <div class="row">
+      <button id="btn-send">📤 Enviar a ESP32</button>
+    </div>
+
+    <footer class="foot">
+      <small>Cambia la IP del ESP32 en <code>script.js</code></small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+:root {
+  --bg1: #0ea5c9;
+  --bg2: #3b82f6;
+  --card: rgba(255,255,255,0.12);
+  --accent: #06b6d4;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{
+  display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,var(--bg1),var(--bg2));
+  font-family:Inter, "Segoe UI", system-ui, Arial;
+  color:#fff;
+  padding:20px;
+}
+
+.card{
+  width:360px;
+  background:var(--card);
+  border-radius:14px;
+  padding:18px;
+  box-shadow:0 8px 30px rgba(0,0,0,0.25);
+  backdrop-filter: blur(6px);
+}
+
+h1{margin:0;font-size:20px}
+.sub{margin:6px 0 14px 0;opacity:0.9;font-size:13px}
+.controls input{
+  width:100%;padding:10px;border-radius:8px;border:none;outline:none;
+  font-size:14px;margin-bottom:10px;
+}
+.row{display:flex;gap:8px}
+.row button{
+  flex:1;padding:10px;border-radius:8px;border:none;background:var(--accent);color:#003;
+  cursor:pointer;font-weight:600;
+}
+.row button:hover{opacity:0.92;transform:translateY(-1px)}
+.result{margin:18px 0;text-align:center}
+.large{font-size:16px;font-weight:700}
+.big{font-size:44px;font-weight:800;margin:6px 0}
+.small{font-size:15px;opacity:0.95}
+.status{font-size:12px;margin-top:8px;color:rgba(255,255,255,0.85)}
+.foot{margin-top:10px;text-align:center;opacity:0.85;font-size:12px}
+code{background:rgba(255,255,255,0.06);padding:2px 6px;border-radius:6px}
